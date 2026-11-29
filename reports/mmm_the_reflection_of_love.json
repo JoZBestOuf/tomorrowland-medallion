@@ -94,22 +94,22 @@
       }
     },
     {
-      "spotPrice": 21307200000,
+      "spotPrice": 19613800000,
       "curveType": "linear",
       "curveDelta": 0,
       "reinvestFulfillBuy": false,
       "reinvestFulfillSell": false,
-      "expiry": 1827418748,
+      "expiry": 1827504759,
       "lpFeeBp": 0,
       "buysideCreatorRoyaltyBp": 0,
       "poolOwner": "EVquz5tTB2wPZDPACSXb69ytsZY26VWZ12kg4Vq1uert",
       "sellsideAssetAmount": 0,
-      "buysidePaymentAmount": 51315868647,
+      "buysidePaymentAmount": 32368018648,
       "buyOrdersAmount": 1,
       "collectionSymbol": "the_reflection_of_love",
       "collectionName": "Tomorrowland: The Reflection of Love",
       "poolType": "buy_sided",
-      "updatedAt": "2026-11-28T16:19:09.557Z",
+      "updatedAt": "2026-11-29T16:12:40.375Z",
       "uuid": "GH8qoyv75AwnfA2frt8CMwtNmnytxUoExUbe53KboxC5",
       "poolKey": "3qGzYtv7FddzuXe9PT5wXR8VRAB8khCCdAPTdNnPDq2H",
       "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
@@ -121,47 +121,16 @@
       "sharedEscrowInfo": {
         "sharedEscrowAddress": "FGqgzKNL9waGX4e5kqcrmiLBFu6AXVx621WTT6KJQMvw",
         "sharedEscrowCount": 1,
-        "sharedEscrowBuysidePaymentAmount": 21307200000
+        "sharedEscrowBuysidePaymentAmount": 19613800000
       }
     },
     {
-      "spotPrice": 21306200000,
+      "spotPrice": 19612800000,
       "curveType": "exp",
       "curveDelta": 0,
       "reinvestFulfillBuy": false,
       "reinvestFulfillSell": false,
-      "expiry": 1824826746,
-      "lpFeeBp": 0,
-      "buysideCreatorRoyaltyBp": 0,
-      "poolOwner": "9taD9QshRxnMzsPcnYpcamu66pwQurfyQ29tbkZVdrS6",
-      "sellsideAssetAmount": 0,
-      "buysidePaymentAmount": 31005270195,
-      "buyOrdersAmount": 1,
-      "collectionSymbol": "the_reflection_of_love",
-      "collectionName": "Tomorrowland: The Reflection of Love",
-      "poolType": "buy_sided",
-      "updatedAt": "2026-11-28T16:19:08.922Z",
-      "uuid": "8mLKu58Sjx2HYyTnv1xWm18M4vMjfLrViSeaoqfdNKYp",
-      "poolKey": "4Qbp1SaZ99nbkfHQGu8WcYoKnyeBZB4vPbSM7tYrV7vg",
-      "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
-      "mints": [],
-      "collectionSellerFeeBasisPoints": 500,
-      "lpFeeEarned": 0,
-      "isMIP1": false,
-      "isOCP": false,
-      "sharedEscrowInfo": {
-        "sharedEscrowAddress": "27DLgkTeGsSqLXBkMVn459XRQivWhXwx4pne3bjuvvVa",
-        "sharedEscrowCount": 1,
-        "sharedEscrowBuysidePaymentAmount": 21306200000
-      }
-    },
-    {
-      "spotPrice": 19600000000,
-      "curveType": "exp",
-      "curveDelta": 0,
-      "reinvestFulfillBuy": false,
-      "reinvestFulfillSell": false,
-      "expiry": 1824699074,
+      "expiry": 1824912757,
       "lpFeeBp": 0,
       "buysideCreatorRoyaltyBp": 0,
       "poolOwner": "AobtWvMNXb9Sf5Us92j52DbHdCDcGjUALFbKkLBeL7FU",
@@ -171,7 +140,7 @@
       "collectionSymbol": "the_reflection_of_love",
       "collectionName": "Tomorrowland: The Reflection of Love",
       "poolType": "buy_sided",
-      "updatedAt": "2026-11-27T04:51:14.987Z",
+      "updatedAt": "2026-11-29T16:12:39.458Z",
       "uuid": "9dvCF7WjqozuE5WeXYUnV2JsVxZ2it4FCgSEdwXVErUL",
       "poolKey": "3wr21XNMfwgfRdstkJiqbHfDA1ygGvSjPKDwhoc6kE8g",
       "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
@@ -183,7 +152,7 @@
       "sharedEscrowInfo": {
         "sharedEscrowAddress": "Gm4JZKpUReQQmPqDMvd8urPdXmpNTM7kooaahW68r9ez",
         "sharedEscrowCount": 1,
-        "sharedEscrowBuysidePaymentAmount": 19600000000
+        "sharedEscrowBuysidePaymentAmount": 19612800000
       }
     },
     {
@@ -197,7 +166,7 @@
       "buysideCreatorRoyaltyBp": 0,
       "poolOwner": "EVquz5tTB2wPZDPACSXb69ytsZY26VWZ12kg4Vq1uert",
       "sellsideAssetAmount": 0,
-      "buysidePaymentAmount": 51315868647,
+      "buysidePaymentAmount": 32368018648,
       "buyOrdersAmount": 1,
       "collectionSymbol": "the_reflection_of_love",
       "collectionName": "Tomorrowland: The Reflection of Love",
@@ -259,7 +228,7 @@
       "buysideCreatorRoyaltyBp": 0,
       "poolOwner": "EVquz5tTB2wPZDPACSXb69ytsZY26VWZ12kg4Vq1uert",
       "sellsideAssetAmount": 0,
-      "buysidePaymentAmount": 51315868647,
+      "buysidePaymentAmount": 32368018648,
       "buyOrdersAmount": 1,
       "collectionSymbol": "the_reflection_of_love",
       "collectionName": "Tomorrowland: The Reflection of Love",
@@ -280,7 +249,7 @@
       }
     },
     {
-      "spotPrice": 12716550000,
+      "spotPrice": 13125000000,
       "curveType": "exp",
       "curveDelta": 0,
       "reinvestFulfillBuy": false,
@@ -295,7 +264,7 @@
       "collectionSymbol": "the_reflection_of_love",
       "collectionName": "Tomorrowland: The Reflection of Love",
       "poolType": "buy_sided",
-      "updatedAt": "2026-11-22T20:00:53.896Z",
+      "updatedAt": "2026-11-28T19:07:51.233Z",
       "uuid": "3AmSs2LizFxUcxtSKVWFS5royvQKofrHMviZdWFaVQqD",
       "poolKey": "6rGnqeXAh3FijQ6vEfxsn36Qt3bybwQJiciJXJK8VdgU",
       "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
@@ -307,7 +276,7 @@
       "sharedEscrowInfo": {
         "sharedEscrowAddress": "ANgaskj244pjnWpm2ZtChhytpR46qY2BLB3iCP1fLSYP",
         "sharedEscrowCount": 1,
-        "sharedEscrowBuysidePaymentAmount": 12716550000
+        "sharedEscrowBuysidePaymentAmount": 13125000000
       }
     },
     {
@@ -620,12 +589,12 @@
       "buysideCreatorRoyaltyBp": 10000,
       "poolOwner": "7VzKwP6CoW6QAhbVaWNjB1NTfgTVefbFAQhsvxVdGB7X",
       "sellsideAssetAmount": 0,
-      "buysidePaymentAmount": 4029631000,
+      "buysidePaymentAmount": 3565631000,
       "buyOrdersAmount": 2,
       "collectionSymbol": "the_reflection_of_love",
       "collectionName": "Tomorrowland: The Reflection of Love",
       "poolType": "buy_sided",
-      "updatedAt": "2026-11-27T16:16:41.361Z",
+      "updatedAt": "2026-11-28T16:26:05.321Z",
       "uuid": "G6ffmrvxCojiWbpg36Nrv7c3wFEy34jujGKsV7Qk7Z8d",
       "poolKey": "7KR7RmNGt5yXSysDLYT57RV6jaBmdESuxi4oNuZLHkn",
       "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
@@ -638,6 +607,37 @@
         "sharedEscrowAddress": "Gq6MXRg162zxySWERUYNNCqagbtj5JWZqhQ4xHfKBKvr",
         "sharedEscrowCount": 2,
         "sharedEscrowBuysidePaymentAmount": 2100000000
+      }
+    },
+    {
+      "spotPrice": 1030373400,
+      "curveType": "exp",
+      "curveDelta": 0,
+      "reinvestFulfillBuy": false,
+      "reinvestFulfillSell": false,
+      "expiry": 1798490760,
+      "lpFeeBp": 0,
+      "buysideCreatorRoyaltyBp": 10000,
+      "poolOwner": "CQRX6vyQEqnKYEJjWY4sN7AdzxtX4xyTTXioN3cnFfES",
+      "sellsideAssetAmount": 0,
+      "buysidePaymentAmount": 2108261000,
+      "buyOrdersAmount": 1,
+      "collectionSymbol": "the_reflection_of_love",
+      "collectionName": "Tomorrowland: The Reflection of Love",
+      "poolType": "buy_sided",
+      "updatedAt": "2026-11-28T20:46:09.409Z",
+      "uuid": "3zgHKTqgMNt37w2UMrAUtyvsCnmZUQ2Xs1GWmXDDaVTH",
+      "poolKey": "GhzQxdjqaSny3AtZnwpjpCpySK4ELsfVt2RzyUi2ZeMW",
+      "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
+      "mints": [],
+      "collectionSellerFeeBasisPoints": 500,
+      "lpFeeEarned": 0,
+      "isMIP1": false,
+      "isOCP": false,
+      "sharedEscrowInfo": {
+        "sharedEscrowAddress": "GrDEbW5yJZF7prWky2ecAwkWEL3i6eCxsKBJDcjh3hez",
+        "sharedEscrowCount": 1,
+        "sharedEscrowBuysidePaymentAmount": 1030373400
       }
     },
     {
@@ -781,12 +781,12 @@
       "buysideCreatorRoyaltyBp": 10000,
       "poolOwner": "7VzKwP6CoW6QAhbVaWNjB1NTfgTVefbFAQhsvxVdGB7X",
       "sellsideAssetAmount": 0,
-      "buysidePaymentAmount": 4029631000,
+      "buysidePaymentAmount": 3565631000,
       "buyOrdersAmount": 2,
       "collectionSymbol": "the_reflection_of_love",
       "collectionName": "Tomorrowland: The Reflection of Love",
       "poolType": "buy_sided",
-      "updatedAt": "2026-11-27T16:16:41.442Z",
+      "updatedAt": "2026-11-28T16:26:05.616Z",
       "uuid": "4dke8i24U6ZoTPQwsaFsauGqy7B1J7rqVxDGJX9iS5Rh",
       "poolKey": "EzvEcMPgK7mhoEckZnDAXxduvv3jQHB2ap8izcQEgne",
       "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
