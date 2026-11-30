@@ -1,0 +1,407 @@
+[
+  {
+    "timestamp": "2026-11-30T21:27:53+01:00",
+    "symbol": "tomorrowland_winter",
+    "name": "A Letter from the Universe",
+    "buy_sol": 62.4,
+    "sell_sol": 61.84499999999999,
+    "sol_eur": 64.55,
+    "buy_eur": 4027.9199999999996,
+    "sell_eur": 3992.0947499999993,
+    "spread_sol": -0.5550000000000068,
+    "spread_eur": -35.825250000000324,
+    "spread_pct": -0.8894230769230879,
+    "buy_change_24h": -0.47846889952153787,
+    "sell_change_24h": -1.0480000000000131,
+    "listing": {
+      "pdaAddress": "7BFC8w55Up3mcVZAdkM3gRazjnvWyqxavW8KMNNBQpsV",
+      "auctionHouse": "E8cU1WiRWjanGxmn96ewBgk9vPTcL6AEZ1t6F6fkgUWe",
+      "tokenAddress": "4PUwMQG7jT7eXuuNTQKWbxMh5X5i2n2H8BZWC53ACeoY",
+      "tokenMint": "FR8wp6wxgsiQdcRRkVJ6BWoTmuBVz441jyuBdgao5pDn",
+      "seller": "89yjTj7iv5qMMv9bhWxjgveZhd6M8fTpGT4F6GFbT5aH",
+      "sellerReferral": "autMW8SgBkVYeBgqYiTuJZnkvDZMVU2MHJh9Jh7CSQ2",
+      "tokenSize": 1,
+      "price": 62.4,
+      "priceInfo": {
+        "solPrice": {
+          "rawAmount": "62400000000",
+          "address": "So11111111111111111111111111111111111111112",
+          "decimals": 9
+        }
+      },
+      "rarity": {},
+      "extra": {
+        "img": ""
+      },
+      "expiry": -1,
+      "token": {
+        "mintAddress": "FR8wp6wxgsiQdcRRkVJ6BWoTmuBVz441jyuBdgao5pDn",
+        "owner": "89yjTj7iv5qMMv9bhWxjgveZhd6M8fTpGT4F6GFbT5aH",
+        "supply": 1,
+        "collection": "tomorrowland_winter",
+        "collectionName": "Tomorrowland: A Letter from the Universe",
+        "name": "Blue Mist #274",
+        "updateAuthority": "7WwfRCyBftGU5gcEfKnLzcnFQvq1CUEZafSDcqcC5PVk",
+        "primarySaleHappened": false,
+        "sellerFeeBasisPoints": 500,
+        "image": "",
+        "attributes": [],
+        "price": 62.4,
+        "listStatus": "listed",
+        "tokenAddress": "4PUwMQG7jT7eXuuNTQKWbxMh5X5i2n2H8BZWC53ACeoY",
+        "priceInfo": {
+          "solPrice": {
+            "rawAmount": "62400000000",
+            "address": "So11111111111111111111111111111111111111112",
+            "decimals": 9
+          }
+        }
+      },
+      "listingSource": "M2"
+    },
+    "pool": {
+      "spotPrice": 65100000000,
+      "curveType": "exp",
+      "curveDelta": 0,
+      "reinvestFulfillBuy": false,
+      "reinvestFulfillSell": false,
+      "expiry": 1796662500,
+      "lpFeeBp": 0,
+      "buysideCreatorRoyaltyBp": 10000,
+      "poolOwner": "6B21yeXVt21B2Ped2tRFRzx8smEWAwA8fjwiZZbFVLGa",
+      "sellsideAssetAmount": 0,
+      "buysidePaymentAmount": 65100000000,
+      "buyOrdersAmount": 1,
+      "collectionSymbol": "tomorrowland_winter",
+      "collectionName": "Tomorrowland: A Letter from the Universe",
+      "poolType": "buy_sided",
+      "updatedAt": "2026-11-30T17:00:11.520Z",
+      "uuid": "GB2Mssx1q36MfuGpHpSFtb2QVq6KgEtkSZz4nBRMigtd",
+      "poolKey": "AgZahSEfCuzgqkX8QUPm3tzFyCsjSUuwRHthXkX6Dn2u",
+      "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
+      "mints": [],
+      "collectionSellerFeeBasisPoints": 500,
+      "lpFeeEarned": 0,
+      "isMIP1": false,
+      "isOCP": false
+    }
+  },
+  {
+    "timestamp": "2026-11-30T21:27:53+01:00",
+    "symbol": "the_reflection_of_love",
+    "name": "The Reflection of Love",
+    "buy_sol": 21.7,
+    "sell_sol": 20.947499999999998,
+    "sol_eur": 64.55,
+    "buy_eur": 1400.735,
+    "sell_eur": 1352.1611249999999,
+    "spread_sol": -0.7525000000000013,
+    "spread_eur": -48.573875000000044,
+    "spread_pct": -3.467741935483877,
+    "buy_change_24h": -1.3636363636363669,
+    "sell_change_24h": 6.799804219478106,
+    "listing": {
+      "pdaAddress": "FmCy4VX6oQU7ZD8xcfpX1Ze33rge2H45EpSvzQfDbSdT",
+      "auctionHouse": "E8cU1WiRWjanGxmn96ewBgk9vPTcL6AEZ1t6F6fkgUWe",
+      "tokenAddress": "969h2izWG7gThxmp87yPuTuHxtjkL6N4ugLWNPHx3btk",
+      "tokenMint": "5Szk58Ux4TqSy69nMEepmZ1zTAD4JhwFRUnwmeknHqoS",
+      "seller": "89yjTj7iv5qMMv9bhWxjgveZhd6M8fTpGT4F6GFbT5aH",
+      "sellerReferral": "autMW8SgBkVYeBgqYiTuJZnkvDZMVU2MHJh9Jh7CSQ2",
+      "tokenSize": 1,
+      "price": 21.7,
+      "priceInfo": {
+        "solPrice": {
+          "rawAmount": "21700000000",
+          "address": "So11111111111111111111111111111111111111112",
+          "decimals": 9
+        }
+      },
+      "rarity": {
+        "howrare": {
+          "rank": 1204
+        },
+        "moonrank": {
+          "rank": 1411,
+          "absolute_rarity": 1411,
+          "crawl": {}
+        }
+      },
+      "extra": {
+        "img": "https://bafybeictcb2tveipreeovsjr2vz2grvxgpmr2uewe7rxuqiwstkptnqnbq.ipfs.nftstorage.link/532.png?ext=png"
+      },
+      "expiry": -1,
+      "token": {
+        "mintAddress": "5Szk58Ux4TqSy69nMEepmZ1zTAD4JhwFRUnwmeknHqoS",
+        "owner": "89yjTj7iv5qMMv9bhWxjgveZhd6M8fTpGT4F6GFbT5aH",
+        "supply": 1,
+        "collection": "the_reflection_of_love",
+        "collectionName": "Tomorrowland: The Reflection of Love",
+        "name": "The Reflection of Love #532",
+        "updateAuthority": "8EuVpWcKsns2dAfj5mS4LWJzSckgLYS7WGbhsAApLvVv",
+        "primarySaleHappened": true,
+        "sellerFeeBasisPoints": 500,
+        "image": "https://bafybeictcb2tveipreeovsjr2vz2grvxgpmr2uewe7rxuqiwstkptnqnbq.ipfs.nftstorage.link/532.png?ext=png",
+        "animationUrl": "https://bafybeictcb2tveipreeovsjr2vz2grvxgpmr2uewe7rxuqiwstkptnqnbq.ipfs.nftstorage.link/532.mp4",
+        "externalUrl": "https://nft.tomorrowland.com",
+        "attributes": [
+          {
+            "trait_type": "Background",
+            "value": "Spotlights Purple"
+          },
+          {
+            "trait_type": "Base",
+            "value": "Gold"
+          },
+          {
+            "trait_type": "Crystal",
+            "value": "Yellow"
+          },
+          {
+            "trait_type": "Energy",
+            "value": "No Energy"
+          },
+          {
+            "trait_type": "Main Lamps",
+            "value": "Warm Lamps 5"
+          },
+          {
+            "trait_type": "Mirror",
+            "value": "Multi Mirror"
+          },
+          {
+            "trait_type": "Mood Lights",
+            "value": "Warm Mood"
+          },
+          {
+            "trait_type": "Orrery",
+            "value": "Full Orrery"
+          },
+          {
+            "trait_type": "Statue",
+            "value": "Mexican Black Calacotta Marble"
+          }
+        ],
+        "properties": {
+          "files": [
+            {
+              "uri": "https://bafybeictcb2tveipreeovsjr2vz2grvxgpmr2uewe7rxuqiwstkptnqnbq.ipfs.nftstorage.link/532.png?ext=png",
+              "type": "image/png"
+            },
+            {
+              "uri": "https://bafybeictcb2tveipreeovsjr2vz2grvxgpmr2uewe7rxuqiwstkptnqnbq.ipfs.nftstorage.link/532.mp4?ext=mp4",
+              "type": "video/mp4"
+            }
+          ],
+          "category": "video",
+          "creators": [
+            {
+              "share": 100,
+              "address": "HHm1oxxi2P7YoLVGuEvGv9sVUTZamZJycWNMRHjDJzbG"
+            }
+          ]
+        },
+        "price": 21.7,
+        "listStatus": "listed",
+        "tokenAddress": "969h2izWG7gThxmp87yPuTuHxtjkL6N4ugLWNPHx3btk",
+        "priceInfo": {
+          "solPrice": {
+            "rawAmount": "21700000000",
+            "address": "So11111111111111111111111111111111111111112",
+            "decimals": 9
+          }
+        }
+      },
+      "listingSource": "M2"
+    },
+    "pool": {
+      "spotPrice": 22050000000,
+      "curveType": "exp",
+      "curveDelta": 0,
+      "reinvestFulfillBuy": false,
+      "reinvestFulfillSell": false,
+      "expiry": 1798618860,
+      "lpFeeBp": 0,
+      "buysideCreatorRoyaltyBp": 10000,
+      "poolOwner": "EQrCkBPqMntv4RU9Het8mQP8kbStng8DM3jAh1gSqY2Z",
+      "sellsideAssetAmount": 0,
+      "buysidePaymentAmount": 22050000000,
+      "buyOrdersAmount": 1,
+      "collectionSymbol": "the_reflection_of_love",
+      "collectionName": "Tomorrowland: The Reflection of Love",
+      "poolType": "buy_sided",
+      "updatedAt": "2026-11-30T08:21:48.340Z",
+      "uuid": "3iettzRz93wN9JxznnFYVBM65DVzeQNbk9WGj6grhY7T",
+      "poolKey": "22LdrkbN84KTtD819r4ysHNfkpfS3Kz6FgSkPCoK2Qsj",
+      "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
+      "mints": [],
+      "collectionSellerFeeBasisPoints": 500,
+      "lpFeeEarned": 0,
+      "isMIP1": false,
+      "isOCP": false,
+      "sharedEscrowInfo": {
+        "sharedEscrowAddress": "DnGMyrbpPLrCxesMn994CE9KcCtngqp9xxrirGfHvtbT",
+        "sharedEscrowCount": 1,
+        "sharedEscrowBuysidePaymentAmount": 22050000000
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-30T21:27:53+01:00",
+    "symbol": "tomorrowland_love_unity",
+    "name": "The Symbol of Love and Unity",
+    "buy_sol": 3.25,
+    "sell_sol": 3.0008,
+    "sol_eur": 64.55,
+    "buy_eur": 209.7875,
+    "sell_eur": 193.70164,
+    "spread_sol": -0.2492000000000001,
+    "spread_eur": -16.085859999999997,
+    "spread_pct": -7.6676923076923105,
+    "buy_change_24h": -6.609195402298849,
+    "sell_change_24h": -4.6911227568683485,
+    "listing": {
+      "pdaAddress": "A4RRimuQsY8PW8a5C8NjniZ9Ao558kDvgwiBUfxt8Uv4",
+      "auctionHouse": "E8cU1WiRWjanGxmn96ewBgk9vPTcL6AEZ1t6F6fkgUWe",
+      "tokenAddress": "BBpJWiBMu7WWJHF38TrgPgfh7setydLzWEooxGAZbPY",
+      "tokenMint": "EvWyBYBVbkvJLLkLrmbc1Q2BR3s1vhCGtYXHz4ZHo9Hg",
+      "seller": "89yjTj7iv5qMMv9bhWxjgveZhd6M8fTpGT4F6GFbT5aH",
+      "sellerReferral": "autMW8SgBkVYeBgqYiTuJZnkvDZMVU2MHJh9Jh7CSQ2",
+      "tokenSize": 1,
+      "price": 3.25,
+      "priceInfo": {
+        "solPrice": {
+          "rawAmount": "3250000000",
+          "address": "So11111111111111111111111111111111111111112",
+          "decimals": 9
+        }
+      },
+      "rarity": {
+        "howrare": {
+          "rank": 2674
+        },
+        "moonrank": {
+          "rank": 1754,
+          "absolute_rarity": 1754,
+          "crawl": {}
+        }
+      },
+      "extra": {
+        "img": "https://bafybeicjyrcpr6eegpxhu5argczsilcymgsarvw26yjsjc2navzg4gl33a.ipfs.nftstorage.link/4248.png?ext=png"
+      },
+      "expiry": -1,
+      "token": {
+        "mintAddress": "EvWyBYBVbkvJLLkLrmbc1Q2BR3s1vhCGtYXHz4ZHo9Hg",
+        "owner": "89yjTj7iv5qMMv9bhWxjgveZhd6M8fTpGT4F6GFbT5aH",
+        "supply": 1,
+        "collection": "tomorrowland_love_unity",
+        "collectionName": "Tomorrowland: The Symbol of Love and Unity",
+        "name": "The Symbol #4248",
+        "updateAuthority": "3HXMJiVfsdrPVuuVSa5cQgBFpSPN73caACinntCyJqt5",
+        "primarySaleHappened": true,
+        "sellerFeeBasisPoints": 500,
+        "image": "https://bafybeicjyrcpr6eegpxhu5argczsilcymgsarvw26yjsjc2navzg4gl33a.ipfs.nftstorage.link/4248.png?ext=png",
+        "animationUrl": "https://bafybeicjyrcpr6eegpxhu5argczsilcymgsarvw26yjsjc2navzg4gl33a.ipfs.nftstorage.link/4248.mp4",
+        "externalUrl": "https://nft.tomorrowland.com",
+        "attributes": [
+          {
+            "trait_type": "Background",
+            "value": "Teal Green"
+          },
+          {
+            "trait_type": "Base",
+            "value": "Red Gold"
+          },
+          {
+            "trait_type": "Creature",
+            "value": "Orbs Blue"
+          },
+          {
+            "trait_type": "Device",
+            "value": "Rings"
+          },
+          {
+            "trait_type": "Effect",
+            "value": "Blue Magic"
+          },
+          {
+            "trait_type": "Icon",
+            "value": "Bronze Blue"
+          },
+          {
+            "trait_type": "Platform",
+            "value": "Black Marble"
+          },
+          {
+            "trait_type": "Text Ornament",
+            "value": "Ribbon Blue"
+          },
+          {
+            "trait_type": "Text Ring",
+            "value": "Unite Forever"
+          }
+        ],
+        "properties": {
+          "files": [
+            {
+              "uri": "https://bafybeicjyrcpr6eegpxhu5argczsilcymgsarvw26yjsjc2navzg4gl33a.ipfs.nftstorage.link/4248.png?ext=png",
+              "type": "image/png"
+            },
+            {
+              "uri": "https://bafybeicjyrcpr6eegpxhu5argczsilcymgsarvw26yjsjc2navzg4gl33a.ipfs.nftstorage.link/4248.mp4?ext=mp4",
+              "type": "video/mp4"
+            }
+          ],
+          "category": "video",
+          "creators": [
+            {
+              "share": 100,
+              "address": "HHm1oxxi2P7YoLVGuEvGv9sVUTZamZJycWNMRHjDJzbG"
+            }
+          ]
+        },
+        "price": 3.25,
+        "listStatus": "listed",
+        "tokenAddress": "BBpJWiBMu7WWJHF38TrgPgfh7setydLzWEooxGAZbPY",
+        "priceInfo": {
+          "solPrice": {
+            "rawAmount": "3250000000",
+            "address": "So11111111111111111111111111111111111111112",
+            "decimals": 9
+          }
+        }
+      },
+      "listingSource": "M2"
+    },
+    "pool": {
+      "spotPrice": 3000800000,
+      "curveType": "linear",
+      "curveDelta": 0,
+      "reinvestFulfillBuy": false,
+      "reinvestFulfillSell": false,
+      "expiry": 1827565110,
+      "lpFeeBp": 0,
+      "buysideCreatorRoyaltyBp": 0,
+      "poolOwner": "EVquz5tTB2wPZDPACSXb69ytsZY26VWZ12kg4Vq1uert",
+      "sellsideAssetAmount": 0,
+      "buysidePaymentAmount": 51082423649,
+      "buyOrdersAmount": 1,
+      "collectionSymbol": "tomorrowland_love_unity",
+      "collectionName": "Tomorrowland: The Symbol of Love and Unity",
+      "poolType": "buy_sided",
+      "updatedAt": "2026-11-30T08:58:31.744Z",
+      "uuid": "7UfL8eLn9DRFggQrAQsCJtAm7BzES1uDUpFjhjQN1pA6",
+      "poolKey": "4KbriAYX6es1N4zncR8Ag3Bicidnztrd8EfBTD8zCKfB",
+      "cosigner": "NTYeYJ1wr4bpM5xo6zx5En44SvJFAd35zTxxNoERYqd",
+      "mints": [],
+      "collectionSellerFeeBasisPoints": 500,
+      "lpFeeEarned": 0,
+      "isMIP1": false,
+      "isOCP": false,
+      "sharedEscrowInfo": {
+        "sharedEscrowAddress": "FGqgzKNL9waGX4e5kqcrmiLBFu6AXVx621WTT6KJQMvw",
+        "sharedEscrowCount": 1,
+        "sharedEscrowBuysidePaymentAmount": 3000800000
+      }
+    }
+  }
+]
