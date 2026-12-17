@@ -1,45 +1,45 @@
 # Relevé Tomorrowland — Medallion of Memoria
 
-Date : **16/12/2026 à 19:14:52 Europe/Paris**
+Date : **17/12/2026 à 15:33:18 Europe/Paris**
 
-Cours SOL/EUR : **49,77 €** — source : Kraken — dernière transaction SOLEUR
+Cours SOL/EUR : **52,97 €** — source : Kraken — dernière transaction SOLEUR
 
 ## A Letter from the Universe
 
-- Achat immédiat : **76,0000 SOL** / **3 782,52 €**
-- Revente immédiate : **73,0010 SOL** / **3 633,26 €**
-- Spread : **-2,9990 SOL** / **-149,26 €** / **-3,95 %**
-- Quote-part achat : **73,86 %**
-- Quote-part revente : **73,67 %**
-- Variation achat : **-1,30 %**
-- Variation revente : **-0,68 %**
+- Achat immédiat : **69,8500 SOL** / **3 699,95 €**
+- Revente immédiate : **60,4748 SOL** / **3 203,35 €**
+- Spread : **-9,3752 SOL** / **-496,61 €** / **-13,42 %**
+- Quote-part achat : **73,20 %**
+- Quote-part revente : **72,32 %**
+- Variation achat : **-8,09 %**
+- Variation revente : **-17,16 %**
 
 ## The Reflection of Love
 
-- Achat immédiat : **23,0990 SOL** / **1 149,64 €**
-- Revente immédiate : **22,5214 SOL** / **1 120,89 €**
-- Spread : **-0,5776 SOL** / **-28,75 €** / **-2,50 %**
-- Quote-part achat : **22,45 %**
-- Quote-part revente : **22,73 %**
-- Variation achat : **0,00 %**
-- Variation revente : **0,00 %**
+- Achat immédiat : **21,8000 SOL** / **1 154,75 €**
+- Revente immédiate : **19,9510 SOL** / **1 056,80 €**
+- Spread : **-1,8490 SOL** / **-97,94 €** / **-8,48 %**
+- Quote-part achat : **22,85 %**
+- Quote-part revente : **23,86 %**
+- Variation achat : **-5,62 %**
+- Variation revente : **-11,41 %**
 
 ## The Symbol of Love and Unity
 
-- Achat immédiat : **3,7999 SOL** / **189,12 €**
-- Revente immédiate : **3,5700 SOL** / **177,68 €**
-- Spread : **-0,2299 SOL** / **-11,44 €** / **-6,05 %**
-- Quote-part achat : **3,69 %**
-- Quote-part revente : **3,60 %**
-- Variation achat : **-0,52 %**
-- Variation revente : **0,00 %**
+- Achat immédiat : **3,7713 SOL** / **199,77 €**
+- Revente immédiate : **3,1924 SOL** / **169,10 €**
+- Spread : **-0,5789 SOL** / **-30,66 €** / **-15,35 %**
+- Quote-part achat : **3,95 %**
+- Quote-part revente : **3,82 %**
+- Variation achat : **-0,75 %**
+- Variation revente : **-10,58 %**
 
 ## Medallion complet
 
-- Coût total d’achat : **102,8989 SOL** / **5 121,28 €**
-- Valeur totale de revente : **99,0924 SOL** / **4 931,83 €**
-- Spread total : **-3,8065 SOL** / **-189,45 €** / **-3,70 %**
+- Coût total d’achat : **95,4213 SOL** / **5 054,47 €**
+- Valeur totale de revente : **83,6182 SOL** / **4 429,25 €**
+- Spread total : **-11,8031 SOL** / **-625,21 €** / **-12,37 %**
 
 ## Conclusion
 
-Liquidité relativement correcte au moment du relevé, mais vérifier la profondeur des offres avant tout achat.
+Liquidité présente mais spread significatif : achat immédiat à envisager seulement sur un prix particulièrement attractif.

@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-16T18:14:56",
+  "generated_at": "2026-12-17T14:33:21",
   "latest": {
+    "timestamp": "2026-12-17T15:33:18+01:00",
+    "total_buy_sol": 95.4213,
+    "total_sell_sol": 83.61817835095,
+    "total_buy_eur": 5054.466261,
+    "total_sell_eur": 4429.254907249821,
+    "sol_eur": 52.97,
+    "spread_pct": -12.369483175192538,
+    "collections": {
+      "tomorrowland_winter": {
+        "name": "A Letter from the Universe",
+        "buy_sol": 69.85,
+        "sell_sol": 60.47477935,
+        "buy_eur": 3699.9545,
+        "sell_eur": 3203.3490621695
+      },
+      "the_reflection_of_love": {
+        "name": "The Reflection of Love",
+        "buy_sol": 21.8,
+        "sell_sol": 19.951,
+        "buy_eur": 1154.746,
+        "sell_eur": 1056.80447
+      },
+      "tomorrowland_love_unity": {
+        "name": "The Symbol of Love and Unity",
+        "buy_sol": 3.7713,
+        "sell_sol": 3.19239900095,
+        "buy_eur": 199.765761,
+        "sell_eur": 169.1013750803215
+      }
+    }
+  },
+  "previous": {
     "timestamp": "2026-12-16T19:14:52+01:00",
     "total_buy_sol": 102.8989,
     "total_sell_sol": 99.0924,
@@ -29,38 +61,6 @@
         "sell_sol": 3.57,
         "buy_eur": 189.121023,
         "sell_eur": 177.6789
-      }
-    }
-  },
-  "previous": {
-    "timestamp": "2026-12-16T04:05:22+01:00",
-    "total_buy_sol": 103.9189,
-    "total_sell_sol": 99.5914,
-    "total_buy_eur": 5381.959831,
-    "total_sell_eur": 5157.838606,
-    "sol_eur": 51.79,
-    "spread_pct": -4.164305049418346,
-    "collections": {
-      "tomorrowland_winter": {
-        "name": "A Letter from the Universe",
-        "buy_sol": 77.0,
-        "sell_sol": 73.5,
-        "buy_eur": 3987.83,
-        "sell_eur": 3806.565
-      },
-      "the_reflection_of_love": {
-        "name": "The Reflection of Love",
-        "buy_sol": 23.099,
-        "sell_sol": 22.5214,
-        "buy_eur": 1196.29721,
-        "sell_eur": 1166.383306
-      },
-      "tomorrowland_love_unity": {
-        "name": "The Symbol of Love and Unity",
-        "buy_sol": 3.8199,
-        "sell_sol": 3.57,
-        "buy_eur": 197.832621,
-        "sell_eur": 184.8903
       }
     }
   },
@@ -4510,6 +4510,38 @@
           "sell_sol": 3.57,
           "buy_eur": 189.121023,
           "sell_eur": 177.6789
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-17T15:33:18+01:00",
+      "total_buy_sol": 95.4213,
+      "total_sell_sol": 83.61817835095,
+      "total_buy_eur": 5054.466261,
+      "total_sell_eur": 4429.254907249821,
+      "sol_eur": 52.97,
+      "spread_pct": -12.369483175192538,
+      "collections": {
+        "tomorrowland_winter": {
+          "name": "A Letter from the Universe",
+          "buy_sol": 69.85,
+          "sell_sol": 60.47477935,
+          "buy_eur": 3699.9545,
+          "sell_eur": 3203.3490621695
+        },
+        "the_reflection_of_love": {
+          "name": "The Reflection of Love",
+          "buy_sol": 21.8,
+          "sell_sol": 19.951,
+          "buy_eur": 1154.746,
+          "sell_eur": 1056.80447
+        },
+        "tomorrowland_love_unity": {
+          "name": "The Symbol of Love and Unity",
+          "buy_sol": 3.7713,
+          "sell_sol": 3.19239900095,
+          "buy_eur": 199.765761,
+          "sell_eur": 169.1013750803215
         }
       }
     }
